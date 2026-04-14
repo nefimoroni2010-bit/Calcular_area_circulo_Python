@@ -1,0 +1,28 @@
+----------------------------------------------------------
+Problematica:
+"El usuario quiere saber cual es el area de un circulo teniendo el radio"
+----------------------------------------------------------
+
+----------------------------------------------------------
+Algotitmo:
+1.Solicitar al usuario que ingrese el radio del circulo.
+2.Calcular el area del circulo utilazando la formula area = π * radio^2
+3.Mostrar al usuario el area calculada.
+----------------------------------------------------------
+
+----------------------------------------------------------
+Pseudocodigo:
+
+inicio
+    # Paso1: Solicitar al usuario que ingrese el radio del circulo.
+    Mostrar mensaje: "Por favor, ingrese el radio del circulo: "
+    Leer el dato ingresasdo y asignarlo a variable radio
+
+    # Paso2: alcular el area del circulo utilazando la formula area = π * radio^2
+    Definir y asignar a la variable area el resultado de π * radio^2
+
+    # Paso3 Mostrar al usuario el area calculada.
+    Mostrar mensaje:"El area del circulo con radio", radio, "es", area
+fin
+
+----------------------------------------------------------
